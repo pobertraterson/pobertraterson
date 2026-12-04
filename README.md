@@ -3,8 +3,13 @@
 - software engineering student at manchester metropolitan university
 - favourite album is power, corruption & lies by new order
 
-# are you good at programming?
-i hope so
+# stuff i think i'm good at
+- vuejs
+- javascript & typescript
+- java
+- spring boot (wip)
+- python
+
 
 # links
 - [bluesky](https://bsky.app/profiles/pobertmc.xyz)
