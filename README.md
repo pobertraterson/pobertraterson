@@ -1,5 +1,5 @@
 # about me
-- from liverpool
+- from liverpool 🇬🇧
 - software engineering student at manchester metropolitan university
 - favourite album is power, corruption & lies by new order
 
